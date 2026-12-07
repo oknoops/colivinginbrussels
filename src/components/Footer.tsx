@@ -111,7 +111,7 @@ export default function Footer() {
                         <h4 className="text-lg font-bold font-heading mb-6 text-white">{t.company}</h4>
                         <ul className="space-y-4 text-sm text-gray-400">
                             <li><Link href={t.aboutHref} className="hover:text-white transition-colors">{t.about}</Link></li>
-                            <li><Link href="/contact" className="hover:text-white transition-colors">{t.contact}</Link></li>
+                            <li><Link href={`${prefix}/contact`} className="hover:text-white transition-colors">{t.contact}</Link></li>
                             <li><Link href={`${prefix}/privacy`} className="hover:text-white transition-colors">{t.privacy}</Link></li>
                             <li><Link href={`${prefix}/terms`} className="hover:text-white transition-colors">{t.terms}</Link></li>
                         </ul>

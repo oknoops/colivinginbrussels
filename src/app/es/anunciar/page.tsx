@@ -37,7 +37,7 @@ export default function AnunciarEs() {
                     <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Somos el punto de partida de muchos recién llegados. Pon tus espacios ante inquilinos con alta intención, justo en el momento en que eligen dónde vivir.</p>
                     <div className="flex flex-col sm:flex-row gap-3 justify-center">
                         <a href="mailto:hello@colivinginbrussels.com?subject=Anunciar%20en%20ColivingInBrussels" className="inline-flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-lg transition-colors shadow-lg">Recibir el media kit</a>
-                        <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg font-semibold bg-white/10 border border-white/25 text-white hover:bg-white/20 transition-all">Hablar con nosotros</Link>
+                        <Link href="/es/contact" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg font-semibold bg-white/10 border border-white/25 text-white hover:bg-white/20 transition-all">Hablar con nosotros</Link>
                     </div>
                 </div>
             </section>
@@ -84,7 +84,7 @@ export default function AnunciarEs() {
                             </div>
                         ))}
                     </div>
-                    <p className="text-center text-sm text-gray-500 mt-8">¿No sabes cuál encaja? <Link href="/contact" className="text-orange-500 font-semibold hover:underline">Cuéntanos tus objetivos</Link> y creamos un plan a medida.</p>
+                    <p className="text-center text-sm text-gray-500 mt-8">¿No sabes cuál encaja? <Link href="/es/contact" className="text-orange-500 font-semibold hover:underline">Cuéntanos tus objetivos</Link> y creamos un plan a medida.</p>
                 </div>
             </section>
 

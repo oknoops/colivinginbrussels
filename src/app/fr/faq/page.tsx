@@ -58,7 +58,7 @@ export default function FaqFr() {
             <div className="container mx-auto py-20 px-4 max-w-3xl">
                 <div className="text-center mb-16">
                     <h1 className="text-4xl md:text-5xl font-bold font-heading mb-6 text-text-dark">Questions fréquentes</h1>
-                    <p className="text-xl text-text">Tout ce qu’il faut savoir sur le coliving à Bruxelles. Vous ne trouvez pas votre réponse ? <Link href="/contact" className="text-orange-500 hover:underline">Contactez-nous</Link>.</p>
+                    <p className="text-xl text-text">Tout ce qu’il faut savoir sur le coliving à Bruxelles. Vous ne trouvez pas votre réponse ? <Link href="/fr/contact" className="text-orange-500 hover:underline">Contactez-nous</Link>.</p>
                 </div>
 
                 <div className="space-y-12">

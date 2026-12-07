@@ -60,7 +60,7 @@ export default function FaqEs() {
             <div className="container mx-auto py-20 px-4 max-w-3xl">
                 <div className="text-center mb-16">
                     <h1 className="text-4xl md:text-5xl font-bold font-heading mb-6 text-text-dark">Preguntas frecuentes</h1>
-                    <p className="text-xl text-text">Todo lo que necesitas saber sobre el coliving en Bruselas. ¿No encuentras tu respuesta? <Link href="/contact" className="text-orange-500 hover:underline">Contáctanos</Link>.</p>
+                    <p className="text-xl text-text">Todo lo que necesitas saber sobre el coliving en Bruselas. ¿No encuentras tu respuesta? <Link href="/es/contact" className="text-orange-500 hover:underline">Contáctanos</Link>.</p>
                 </div>
 
                 <div className="space-y-12">

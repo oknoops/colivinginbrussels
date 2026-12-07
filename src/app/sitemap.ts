@@ -126,6 +126,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })),
     );
 
+    // Localized contact pages (EN /contact already in the static routes above)
+    const contactRoutes = ['/fr', '/nl', '/es'].map((prefix) => ({
+        url: `${baseUrl}${prefix}/contact`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly' as const,
+        priority: 0.5,
+    }));
+
     // Coliving-by-persona landing pages (EN + FR/NL/ES)
     const personaSlugs = ['students', 'interns', 'digital-nomads', 'young-professionals', 'couples', 'expats'];
     const personaRoutes = personaSlugs.flatMap((slug) =>
@@ -137,5 +145,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })),
     );
 
-    return [...routes, ...blogRoutes, ...actorRoutes, ...neighborhoodRoutes, ...colivingHoodRoutes, ...personaRoutes, ...legalRoutes];
+    return [...routes, ...blogRoutes, ...actorRoutes, ...neighborhoodRoutes, ...colivingHoodRoutes, ...personaRoutes, ...legalRoutes, ...contactRoutes];
 }

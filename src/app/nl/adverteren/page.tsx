@@ -36,7 +36,7 @@ export default function AdverterenNl() {
                     <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Wij zijn het startpunt van veel nieuwkomers. Zet jouw ruimtes voor huurders met een hoge intentie, precies op het moment dat ze kiezen waar ze gaan wonen.</p>
                     <div className="flex flex-col sm:flex-row gap-3 justify-center">
                         <a href="mailto:hello@colivinginbrussels.com?subject=Adverteren%20op%20ColivingInBrussels" className="inline-flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-lg transition-colors shadow-lg">Ontvang het media kit</a>
-                        <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg font-semibold bg-white/10 border border-white/25 text-white hover:bg-white/20 transition-all">Praat met ons</Link>
+                        <Link href="/nl/contact" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg font-semibold bg-white/10 border border-white/25 text-white hover:bg-white/20 transition-all">Praat met ons</Link>
                     </div>
                 </div>
             </section>
@@ -83,7 +83,7 @@ export default function AdverterenNl() {
                             </div>
                         ))}
                     </div>
-                    <p className="text-center text-sm text-gray-500 mt-8">Niet zeker wat past? <Link href="/contact" className="text-orange-500 font-semibold hover:underline">Vertel ons je doelen</Link> en we bouwen een formule op maat.</p>
+                    <p className="text-center text-sm text-gray-500 mt-8">Niet zeker wat past? <Link href="/nl/contact" className="text-orange-500 font-semibold hover:underline">Vertel ons je doelen</Link> en we bouwen een formule op maat.</p>
                 </div>
             </section>
 

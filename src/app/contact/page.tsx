@@ -6,6 +6,12 @@ export const metadata: Metadata = {
     description: 'Get in touch with the ColivingInBrussels team. Report inaccuracies, suggest new spaces, or just say hello.',
     alternates: {
         canonical: 'https://colivinginbrussels.com/contact',
+        languages: {
+            en: 'https://colivinginbrussels.com/contact',
+            fr: 'https://colivinginbrussels.com/fr/contact',
+            nl: 'https://colivinginbrussels.com/nl/contact',
+            es: 'https://colivinginbrussels.com/es/contact',
+        },
     },
 };
 

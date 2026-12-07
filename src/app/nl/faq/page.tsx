@@ -59,7 +59,7 @@ export default function FaqNl() {
             <div className="container mx-auto py-20 px-4 max-w-3xl">
                 <div className="text-center mb-16">
                     <h1 className="text-4xl md:text-5xl font-bold font-heading mb-6 text-text-dark">Veelgestelde vragen</h1>
-                    <p className="text-xl text-text">Alles wat je moet weten over coliving in Brussel. Vind je je antwoord niet? <Link href="/contact" className="text-orange-500 hover:underline">Contacteer ons</Link>.</p>
+                    <p className="text-xl text-text">Alles wat je moet weten over coliving in Brussel. Vind je je antwoord niet? <Link href="/nl/contact" className="text-orange-500 hover:underline">Contacteer ons</Link>.</p>
                 </div>
 
                 <div className="space-y-12">
