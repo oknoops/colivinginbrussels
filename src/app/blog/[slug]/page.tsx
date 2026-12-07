@@ -3,6 +3,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import Link from 'next/link';
 import BlogCover from '@/components/BlogCover';
+import NewsletterSignup from '@/components/NewsletterSignup';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 
@@ -140,6 +141,8 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                     </Link>
                 </div>
             </div>
+
+            <NewsletterSignup locale="en" variant="block" />
         </article>
     );
 }

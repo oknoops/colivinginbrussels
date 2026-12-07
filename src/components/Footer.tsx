@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import Logo from '@/components/Logo';
+import NewsletterSignup from '@/components/NewsletterSignup';
 import { localeFromPath, homeFor } from '@/lib/i18n';
 
 const COPY = {
@@ -114,6 +115,10 @@ export default function Footer() {
                             <li><Link href="/terms" className="hover:text-white transition-colors">{t.terms}</Link></li>
                         </ul>
                     </div>
+                </div>
+
+                <div className="pb-14 mb-4 border-t border-gray-800 pt-12">
+                    <NewsletterSignup locale={locale} variant="footer" />
                 </div>
 
                 <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">

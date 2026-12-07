@@ -3,6 +3,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import Link from 'next/link';
 import BlogCover from '@/components/BlogCover';
+import NewsletterSignup from '@/components/NewsletterSignup';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 
@@ -106,6 +107,8 @@ export default async function BlogPostEs({ params }: { params: Promise<{ slug: s
                     <Link href="/matchmaker" className="px-8 py-3 rounded-lg font-semibold border border-border bg-white text-text-dark hover:border-orange-400 transition-all">Haz el test →</Link>
                 </div>
             </div>
+
+            <NewsletterSignup locale="es" variant="block" />
         </article>
     );
 }
