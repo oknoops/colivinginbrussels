@@ -5,6 +5,12 @@ export const metadata: Metadata = {
     description: 'Terms of use for ColivingInBrussels. Please read before using our website.',
     alternates: {
         canonical: 'https://colivinginbrussels.com/terms',
+        languages: {
+            en: 'https://colivinginbrussels.com/terms',
+            fr: 'https://colivinginbrussels.com/fr/terms',
+            nl: 'https://colivinginbrussels.com/nl/terms',
+            es: 'https://colivinginbrussels.com/es/terms',
+        },
     },
 };
 

@@ -42,7 +42,7 @@ const COPY: Record<Locale, {
         error: 'Une erreur est survenue. Veuillez réessayer.',
         consent: 'En vous inscrivant, vous acceptez de recevoir nos emails. Voir notre',
         privacy: 'politique de confidentialité',
-        privacyHref: '/privacy',
+        privacyHref: '/fr/privacy',
     },
     nl: {
         heading: 'Ontvang de Brusselse coliving-nieuwsbrief',
@@ -55,7 +55,7 @@ const COPY: Record<Locale, {
         error: 'Er ging iets mis. Probeer het opnieuw.',
         consent: 'Door in te schrijven ga je akkoord met het ontvangen van e-mails. Zie ons',
         privacy: 'privacybeleid',
-        privacyHref: '/privacy',
+        privacyHref: '/nl/privacy',
     },
     es: {
         heading: 'Recibe el boletín de coliving de Bruselas',
@@ -68,7 +68,7 @@ const COPY: Record<Locale, {
         error: 'Algo salió mal. Inténtalo de nuevo.',
         consent: 'Al suscribirte aceptas recibir nuestros emails. Consulta nuestra',
         privacy: 'política de privacidad',
-        privacyHref: '/privacy',
+        privacyHref: '/es/privacy',
     },
 };
 

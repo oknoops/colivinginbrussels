@@ -116,6 +116,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })),
     );
 
+    // Legal pages (EN + FR/NL/ES)
+    const legalRoutes = ['', '/fr', '/nl', '/es'].flatMap((prefix) =>
+        ['/privacy', '/terms'].map((path) => ({
+            url: `${baseUrl}${prefix}${path}`,
+            lastModified: new Date(),
+            changeFrequency: 'yearly' as const,
+            priority: 0.3,
+        })),
+    );
+
     // Coliving-by-persona landing pages (EN + FR/NL/ES)
     const personaSlugs = ['students', 'interns', 'digital-nomads', 'young-professionals', 'couples', 'expats'];
     const personaRoutes = personaSlugs.flatMap((slug) =>
@@ -127,5 +137,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })),
     );
 
-    return [...routes, ...blogRoutes, ...actorRoutes, ...neighborhoodRoutes, ...colivingHoodRoutes, ...personaRoutes];
+    return [...routes, ...blogRoutes, ...actorRoutes, ...neighborhoodRoutes, ...colivingHoodRoutes, ...personaRoutes, ...legalRoutes];
 }

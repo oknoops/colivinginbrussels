@@ -5,6 +5,12 @@ export const metadata: Metadata = {
     description: 'Privacy policy for ColivingInBrussels. How we collect, use, and protect your data.',
     alternates: {
         canonical: 'https://colivinginbrussels.com/privacy',
+        languages: {
+            en: 'https://colivinginbrussels.com/privacy',
+            fr: 'https://colivinginbrussels.com/fr/privacy',
+            nl: 'https://colivinginbrussels.com/nl/privacy',
+            es: 'https://colivinginbrussels.com/es/privacy',
+        },
     },
 };
 

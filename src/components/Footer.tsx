@@ -78,6 +78,7 @@ export default function Footer() {
     const locale = localeFromPath(pathname);
     const t = COPY[locale];
     const year = 2026;
+    const prefix = locale === 'en' ? '' : `/${locale}`;
 
     return (
         <footer className="bg-gray-900 text-white pt-20 pb-10 border-t border-gray-800">
@@ -111,8 +112,8 @@ export default function Footer() {
                         <ul className="space-y-4 text-sm text-gray-400">
                             <li><Link href={t.aboutHref} className="hover:text-white transition-colors">{t.about}</Link></li>
                             <li><Link href="/contact" className="hover:text-white transition-colors">{t.contact}</Link></li>
-                            <li><Link href="/privacy" className="hover:text-white transition-colors">{t.privacy}</Link></li>
-                            <li><Link href="/terms" className="hover:text-white transition-colors">{t.terms}</Link></li>
+                            <li><Link href={`${prefix}/privacy`} className="hover:text-white transition-colors">{t.privacy}</Link></li>
+                            <li><Link href={`${prefix}/terms`} className="hover:text-white transition-colors">{t.terms}</Link></li>
                         </ul>
                     </div>
                 </div>
@@ -124,8 +125,8 @@ export default function Footer() {
                 <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
                     <p>&copy; {year} ColivingInBrussels. {t.made}</p>
                     <div className="flex gap-6">
-                        <Link href="/privacy" className="hover:text-gray-300">{t.privacy}</Link>
-                        <Link href="/terms" className="hover:text-gray-300">{t.terms}</Link>
+                        <Link href={`${prefix}/privacy`} className="hover:text-gray-300">{t.privacy}</Link>
+                        <Link href={`${prefix}/terms`} className="hover:text-gray-300">{t.terms}</Link>
                     </div>
                 </div>
             </div>
