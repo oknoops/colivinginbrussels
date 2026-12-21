@@ -58,6 +58,22 @@ export default function AboutPage() {
                         We do not earn referral fees or commissions from any coliving operator. Our reviews and rankings are based solely on research, community feedback, and our own experience. When we recommend a space, it is because we genuinely think it is good, not because someone paid us.
                     </p>
                 </div>
+
+                <div className="bg-white rounded-2xl border border-border p-8 shadow-sm">
+                    <h2 className="text-2xl font-bold font-heading text-text-dark mb-4">Partners &amp; Resources</h2>
+                    <p>
+                        We point readers to other independent resources that make finding a coliving home easier. Looking beyond Brussels?{' '}
+                        <a
+                            href="https://bookmycoliving.com"
+                            target="_blank"
+                            rel="noopener"
+                            className="text-primary font-medium hover:underline"
+                        >
+                            BookMyColiving
+                        </a>{' '}
+                        is a global platform for discovering and booking coliving spaces around the world.
+                    </p>
+                </div>
             </div>
 
             <div className="mt-12 text-center">
